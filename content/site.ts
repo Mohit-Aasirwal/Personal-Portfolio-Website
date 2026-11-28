@@ -11,33 +11,33 @@ export const me = {
   linkedin: "https://www.linkedin.com/in/mohit-aasirwal",
   headline: "I build the parts of your product that make money.",
   intro:
-    "I'm Mohit, a product engineer. Last year I worked on consumer subscription products that do eight figures a year. What I built brought in six figures on its own, kept one in five cancelling customers, and took a public rating from 1.8 to 4.6.",
+    "I'm Mohit, a product engineer. Last year I worked on consumer subscription products that make eight figures in US dollars a year. What I built brought in six figures of that on its own, kept one in five cancelling customers, and took a public rating from 1.8 to 4.6 out of 5.",
   status: "I'm looking for my next team, and I can start now.",
   cta: "Talk to me",
 };
 
 export const numbers = [
-  { value: "Six figures", label: "collected from customers who came in through channels I built" },
+  { value: "Six figures", label: "in US dollars, collected from customers who came in through channels I built" },
   { value: "5,000+", label: "paying subscribers through those channels" },
-  { value: "1 in 5", label: "cancelling customers kept by the save flow I built" },
-  { value: "1.8 → 4.6", label: "public review rating after my review system" },
+  { value: "1 in 5", label: "customers who started to cancel stayed, after the save flow I built" },
+  { value: "1.8 → 4.6", label: "out of 5, the public review rating before and after my review system" },
 ];
 
 export const value = [
   {
     title: "More money from the visitors you already paid for",
     body: "Most products lose people at checkout and never speak to them again. I build what brings them back: follow-up email, timed offers, a win-back for people who cancelled, and landing pages that load fast and read well in the buyer's own language.",
-    result: "Six figures collected, 5,000+ subscribers, and a Spanish-speaking market opened on the same ad spend.",
+    result: "Six figures (USD) collected, 5,000+ paying subscribers, and a Spanish-speaking market opened on the same ad spend.",
   },
   {
     title: "Clear answers about what is working",
     body: "I connect checkout to the revenue dashboard, so a team can see which ad, channel or experiment each paying customer came from and stop funding the ones that don't pay.",
-    result: "Revenue traceable to its source went from none to about three quarters.",
+    result: "The share of revenue traceable to its source went from 0% to about 75%.",
   },
   {
     title: "Customers who stay, and say so",
     body: "I build the things that make a product feel looked after: updates people don't have to ask for, search that finds what they need, a fair offer when they try to leave, and a nudge to review us when they're happy.",
-    result: "One in five cancelling customers stayed. Rating up from 1.8 to 4.6. Features used by tens of thousands of people.",
+    result: "One in five customers who started to cancel stayed. Rating up from 1.8 to 4.6 out of 5. Features used by tens of thousands of people.",
   },
 ];
 
@@ -67,7 +67,7 @@ export const work = {
     {
       title: "The channels that sell",
       body: "People were leaving checkout and nothing brought them back. I built the follow-up: abandoned-cart and lifecycle email, an onboarding series, a two-step sale, a win-back offer for people who had cancelled, and blog pages that send readers to checkout. Then I carried the whole setup to the next product.",
-      result: "Six figures collected from customers who came in this way.",
+      result: "Six figures (USD) collected from customers who came in this way.",
     },
     {
       title: "Referrals and creators, tracked from click to sale",
@@ -78,7 +78,7 @@ export const work = {
       title: "Turning happy customers into public reviews",
       body: "The product had happy users and almost none of them said so in public. I built the review system alone: a rating prompt after a customer's first good result, star ratings in email, a path to a public review site for people who rated us well, and a private feedback path for those who didn't.",
       result:
-        "Public rating went from 1.8 to 4.6. More than 10,000 customers rated us in the app and close to 9,000 went on to review us publicly.",
+        "Public rating went from 1.8 to 4.6 out of 5. More than 10,000 customers rated us in the app and close to 9,000 went on to review us publicly.",
     },
     {
       title: "The front door",
@@ -90,7 +90,7 @@ export const work = {
       title: "Knowing where the money comes from",
       body: "Ads were the biggest cost and nobody could say which ones paid off. I added channel tracking at checkout on three products and built the payment pipeline behind the revenue dashboards: subscriptions, invoices, renewals, and revenue by ad and by experiment.",
       result:
-        "Channel-tagged revenue went from none to about three quarters. The growth team plans spend from these dashboards.",
+        "The share of revenue tagged with its channel went from 0% to about 75%. The growth team plans spend from these dashboards.",
     },
     {
       title: "Features people use every day",
@@ -109,9 +109,18 @@ export const side = {
   image: { src: "/undertone.jpg", width: 1600, height: 900, alt: "Undertone showing synced lyrics on a desktop" },
 };
 
-export const experience = [
-  { when: "2025 to 2026", who: "Triplespeed", what: "Product engineer" },
-  { when: "2025", who: "Atmos Protocol", what: "Full stack developer, trading app on Supra" },
+type Job = { when: string; who: string; what: string; url?: string; preview?: string; caption?: string };
+
+export const experience: Job[] = [
+  { when: "2025 to 2026", who: "Triplespeed", what: "Product engineer", url: "https://www.triplespeed.com/", preview: "/previews/triplespeed.jpg", caption: "triplespeed.com" },
+  { when: "2025", who: "Atmos Protocol", what: "Full stack developer, trading app on Supra", url: "https://atmos.ag/", preview: "/previews/atmos.jpg", caption: "atmos.ag" },
   { when: "2024", who: "Agrivision4U", what: "Full stack developer" },
-  { when: "2023", who: "XROS Fellowship", what: "One of 100 fellows chosen from 10,000 applicants" },
+  {
+    when: "2023",
+    who: "XROS Fellowship",
+    what: "One of 100 fellows chosen from 10,000 applicants",
+    url: "https://about.fb.com/news/2022/11/accelerating-indias-contribution-in-extended-reality-technologies/",
+    preview: "/previews/xros.jpg",
+    caption: "about.fb.com, Meta's announcement",
+  },
 ];

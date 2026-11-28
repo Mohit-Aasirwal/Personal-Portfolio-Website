@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Company } from "@/components/Company";
 import { experience, me, numbers, plan, side, value, work } from "@/content/site";
 
 export default function Home() {
@@ -130,7 +131,8 @@ export default function Home() {
               <li key={job.who} className="row">
                 <span className="side mono">{job.when}</span>
                 <div>
-                  <b>{job.who}</b> <span>· {job.what}</span>
+                  <b>{job.url && job.preview ? <Company name={job.who} url={job.url} preview={job.preview} caption={job.caption ?? ""} /> : job.who}</b>{" "}
+                  <span>· {job.what}</span>
                 </div>
               </li>
             ))}
