@@ -1,14 +1,16 @@
 import Image from "next/image";
-import { experience, me, side, work } from "@/content/site";
+import { experience, me, numbers, plan, side, value, work } from "@/content/site";
 
 export default function Home() {
+  const mail = `mailto:${me.email}`;
+
   return (
     <div className="page">
       <header className="top">
         <b>{me.name}</b>
         <nav>
+          <a href="#value">What I bring</a>
           <a href="#work">Work</a>
-          <a href="#side">Side projects</a>
           <a href="#experience">Experience</a>
         </nav>
       </header>
@@ -16,7 +18,7 @@ export default function Home() {
       <main>
         <section className="row hero">
           <div className="side">
-            <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="150px" priority />
+            <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="160px" priority />
             <p className="mono">
               {me.role}
               <br />
@@ -26,15 +28,57 @@ export default function Home() {
           <div>
             <h1>{me.headline}</h1>
             <p>{me.intro}</p>
-            <p>
-              {me.status} <a href={`mailto:${me.email}`}>{me.email}</a>
+            <p className="ask">
+              <a className="button" href={mail}>
+                {me.cta}
+              </a>
+              <span>{me.status}</span>
             </p>
           </div>
         </section>
 
+        <ul className="numbers" aria-label="Results">
+          {numbers.map((n) => (
+            <li key={n.value}>
+              <strong>{n.value}</strong>
+              <span>{n.label}</span>
+            </li>
+          ))}
+        </ul>
+
+        <section id="value" className="row">
+          <div className="side">
+            <h2>What I bring</h2>
+          </div>
+          <div className="pieces">
+            {value.map((v) => (
+              <article key={v.title} className="piece">
+                <h3>{v.title}</h3>
+                <p>{v.body}</p>
+                <p className="result">{v.result}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section id="plan" className="row">
+          <div className="side">
+            <h2>My first 90 days with you</h2>
+          </div>
+          <ol className="plan">
+            {plan.map((step) => (
+              <li key={step.title}>
+                <span className="mono">{step.when}</span>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
         <section id="work" className="row">
           <div className="side">
-            <h2>Work</h2>
+            <h2>The work</h2>
             <p className="mono">
               {work.where}
               <br />
@@ -42,6 +86,7 @@ export default function Home() {
             </p>
           </div>
           <div className="pieces">
+            <p className="lead">{work.summary}</p>
             {work.pieces.map((piece) => (
               <article key={piece.title} className="piece">
                 <h3>{piece.title}</h3>
@@ -66,7 +111,7 @@ export default function Home() {
               width={side.image.width}
               height={side.image.height}
               alt={side.image.alt}
-              sizes="(max-width: 760px) 100vw, 620px"
+              sizes="(max-width: 700px) 100vw, 680px"
             />
             <p>
               <a href={side.url}>{side.url.replace("https://", "")}</a>
@@ -91,12 +136,25 @@ export default function Home() {
             ))}
           </ul>
         </section>
+
+        <section className="row closing">
+          <div className="side" />
+          <div>
+            <h3>If one of these numbers is one you need moved, write to me.</h3>
+            <p className="ask">
+              <a className="button" href={mail}>
+                {me.cta}
+              </a>
+              <a href={mail}>{me.email}</a>
+            </p>
+          </div>
+        </section>
       </main>
 
       <footer className="row">
         <span className="side mono">{me.location}</span>
         <div className="links">
-          <a href={`mailto:${me.email}`}>Email</a>
+          <a href={mail}>Email</a>
           <a href={me.github}>GitHub</a>
           <a href={me.linkedin}>LinkedIn</a>
           {me.resume ? <a href={me.resume}>Resume (PDF)</a> : <span className="soon">Resume, coming soon</span>}

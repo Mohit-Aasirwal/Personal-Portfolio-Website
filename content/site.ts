@@ -9,15 +9,60 @@ export const me = {
   email: "mohitaasirwal@gmail.com",
   github: "https://github.com/Mohit-Aasirwal",
   linkedin: "https://www.linkedin.com/in/mohit-aasirwal",
-  headline: "I build products, ship them, own them, and help them grow.",
+  headline: "I build the parts of your product that make money.",
   intro:
-    "For the past year I was a product engineer at Triplespeed, working across consumer subscription products that do eight figures a year. I shipped about 150 changes across four of them, from the landing page a visitor first sees to the payment data the company plans from.",
-  status: "I'm looking for my next team.",
+    "I'm Mohit, a product engineer. Last year I worked on consumer subscription products that do eight figures a year. What I built brought in six figures on its own, kept one in five cancelling customers, and took a public rating from 1.8 to 4.6.",
+  status: "I'm looking for my next team, and I can start now.",
+  cta: "Talk to me",
 };
+
+export const numbers = [
+  { value: "Six figures", label: "collected from customers who came in through channels I built" },
+  { value: "5,000+", label: "paying subscribers through those channels" },
+  { value: "1 in 5", label: "cancelling customers kept by the save flow I built" },
+  { value: "1.8 → 4.6", label: "public review rating after my review system" },
+];
+
+export const value = [
+  {
+    title: "More money from the visitors you already paid for",
+    body: "Most products lose people at checkout and never speak to them again. I build what brings them back: follow-up email, timed offers, a win-back for people who cancelled, and landing pages that load fast and read well in the buyer's own language.",
+    result: "Six figures collected, 5,000+ subscribers, and a Spanish-speaking market opened on the same ad spend.",
+  },
+  {
+    title: "Clear answers about what is working",
+    body: "I connect checkout to the revenue dashboard, so a team can see which ad, channel or experiment each paying customer came from and stop funding the ones that don't pay.",
+    result: "Revenue traceable to its source went from none to about three quarters.",
+  },
+  {
+    title: "Customers who stay, and say so",
+    body: "I build the things that make a product feel looked after: updates people don't have to ask for, search that finds what they need, a fair offer when they try to leave, and a nudge to review us when they're happy.",
+    result: "One in five cancelling customers stayed. Rating up from 1.8 to 4.6. Features used by tens of thousands of people.",
+  },
+];
+
+export const plan = [
+  {
+    when: "First two weeks",
+    title: "Find the leaks",
+    body: "I read your funnel, checkout and cancellation data, then come back with where money is being lost and what each fix is worth.",
+  },
+  {
+    when: "First month",
+    title: "Ship the fixes that pay for themselves",
+    body: "Checkout recovery, a cancel-save flow and source tracking can be live within weeks, because I have built them before.",
+  },
+  {
+    when: "After that",
+    title: "Own a number",
+    body: "Give me conversion, retention or revenue per visitor. I work across design, backend, email and data to move it, and I report on it in plain numbers.",
+  },
+];
 
 export const work = {
   where: "Triplespeed",
   when: "2025 to 2026",
+  summary: "About 150 features and fixes shipped across four products in one year, over 1,000 commits. These are the ones behind the numbers above.",
   pieces: [
     {
       title: "The channels that sell",
