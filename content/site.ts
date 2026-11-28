@@ -5,7 +5,7 @@ export const me = {
   role: "Product engineer",
   location: "Indiranagar, Bangalore",
   photo: { src: "/mohit-2.jpg", width: 600, height: 720, alt: "Mohit Aasirwal" },
-  resume: "https://drive.google.com/file/d/1WBwioraJDKJ9bus9Dyo1JVqUOc4eeI6d/view", // public copy on Google Drive, with products unnamed
+  resume: "https://drive.google.com/file/d/1qJU50IJRIt3lOpxhCjSifWPZ0nczmPr9/view", // public copy on Google Drive, with products unnamed
   email: "mohitaasirwal@gmail.com",
   github: "https://github.com/Mohit-Aasirwal",
   linkedin: "https://www.linkedin.com/in/mohit-aasirwal",
