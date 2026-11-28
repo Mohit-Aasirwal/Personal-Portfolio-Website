@@ -113,7 +113,18 @@ section {
 }
 
 .hero .side {
-  padding-top: 18px;
+  padding-top: 8px;
+}
+
+.photo {
+  display: block;
+  width: 150px;
+  height: auto;
+  border-radius: 3px;
+}
+
+.hero .side .mono {
+  margin-top: 12px;
 }
 
 h1,
@@ -203,6 +214,10 @@ footer {
   font-size: 16px;
 }
 
+.soon {
+  color: var(--soft);
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -241,6 +256,14 @@ footer {
 
   .hero .side {
     padding-top: 0;
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .photo {
+    width: 96px;
   }
 
   .side .mono {

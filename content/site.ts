@@ -3,6 +3,9 @@
 export const me = {
   name: "Mohit Aasirwal",
   role: "Product engineer",
+  location: "Indiranagar, Bangalore",
+  photo: { src: "/mohit.jpg", width: 600, height: 720, alt: "Mohit Aasirwal" },
+  resume: null as string | null, // set to "/resume.pdf" once the file is in public/
   email: "mohitaasirwal@gmail.com",
   github: "https://github.com/Mohit-Aasirwal",
   linkedin: "https://www.linkedin.com/in/mohit-aasirwal",
@@ -30,7 +33,7 @@ export const work = {
       title: "Turning happy customers into public reviews",
       body: "The product had happy users and almost none of them said so in public. I built the review system alone: a rating prompt after a customer's first good result, star ratings in email, a path to a public review site for people who rated us well, and a private feedback path for those who didn't.",
       result:
-        "More than 10,000 customers rated us in the app and close to 9,000 went on to review us publicly.",
+        "Public rating went from 1.8 to 4.6. More than 10,000 customers rated us in the app and close to 9,000 went on to review us publicly.",
     },
     {
       title: "The front door",

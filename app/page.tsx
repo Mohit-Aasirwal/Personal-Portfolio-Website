@@ -15,7 +15,14 @@ export default function Home() {
 
       <main>
         <section className="row hero">
-          <p className="side mono">{me.role}</p>
+          <div className="side">
+            <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="150px" priority />
+            <p className="mono">
+              {me.role}
+              <br />
+              {me.location}
+            </p>
+          </div>
           <div>
             <h1>{me.headline}</h1>
             <p>{me.intro}</p>
@@ -87,11 +94,12 @@ export default function Home() {
       </main>
 
       <footer className="row">
-        <span className="side mono">© {new Date().getFullYear()}</span>
+        <span className="side mono">{me.location}</span>
         <div className="links">
           <a href={`mailto:${me.email}`}>Email</a>
           <a href={me.github}>GitHub</a>
           <a href={me.linkedin}>LinkedIn</a>
+          {me.resume ? <a href={me.resume}>Resume (PDF)</a> : <span className="soon">Resume, coming soon</span>}
         </div>
       </footer>
     </div>
