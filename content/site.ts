@@ -4,7 +4,7 @@ export const me = {
   name: "Mohit Aasirwal",
   role: "Product engineer",
   location: "Indiranagar, Bangalore",
-  photo: { src: "/mohit.jpg", width: 600, height: 720, alt: "Mohit Aasirwal" },
+  photo: { src: "/mohit-2.jpg", width: 600, height: 720, alt: "Mohit Aasirwal" },
   resume: null as string | null, // set to "/resume.pdf" once the file is in public/
   email: "mohitaasirwal@gmail.com",
   github: "https://github.com/Mohit-Aasirwal",
