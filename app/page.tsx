@@ -13,6 +13,9 @@ export default function Home() {
           <a href="#value">What I bring</a>
           <a href="#work">Work</a>
           <a href="#experience">Experience</a>
+          <a href={me.resume} target="_blank" rel="noopener noreferrer">
+            Resume
+          </a>
         </nav>
       </header>
 
@@ -32,6 +35,9 @@ export default function Home() {
             <p className="ask">
               <a className="button" href={mail}>
                 {me.cta}
+              </a>
+              <a href={me.resume} target="_blank" rel="noopener noreferrer">
+                Resume (PDF)
               </a>
               <span>{me.status}</span>
             </p>
@@ -148,6 +154,9 @@ export default function Home() {
                 {me.cta}
               </a>
               <a href={mail}>{me.email}</a>
+              <a href={me.resume} target="_blank" rel="noopener noreferrer">
+                Resume (PDF)
+              </a>
             </p>
           </div>
         </section>
@@ -159,7 +168,9 @@ export default function Home() {
           <a href={mail}>Email</a>
           <a href={me.github}>GitHub</a>
           <a href={me.linkedin}>LinkedIn</a>
-          {me.resume ? <a href={me.resume}>Resume (PDF)</a> : <span className="soon">Resume, coming soon</span>}
+          <a href={me.resume} target="_blank" rel="noopener noreferrer">
+            Resume (PDF)
+          </a>
         </div>
       </footer>
     </div>
