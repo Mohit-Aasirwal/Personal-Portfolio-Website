@@ -7,7 +7,7 @@ export const me = {
   photo: { src: "/mohit-2.jpg", dither: "/mohit-2-dither.png", tone: "/mohit-2-tone.png", width: 600, height: 720, alt: "Mohit Aasirwal" },
   resume: "https://drive.google.com/file/d/1qJU50IJRIt3lOpxhCjSifWPZ0nczmPr9/view", // public copy on Google Drive, with products unnamed
   email: "mohitaasirwal@gmail.com",
-  contactKey: "", // Web3Forms access key (public by design); empty means the button opens email instead
+  contactKey: "5087ddc5-b902-45b6-97de-b829a43f0e2e", // Web3Forms access key (public by design); empty means the button opens email instead
   github: "https://github.com/Mohit-Aasirwal",
   linkedin: "https://www.linkedin.com/in/mohit-aasirwal",
   headline: "I build the parts of your product that make money.",
