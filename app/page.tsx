@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Company } from "@/components/Company";
+import { Talk } from "@/components/Talk";
 import { DitherCanvas } from "@/components/DitherCanvas";
 import { experience, me, numbers, plan, side, value, work } from "@/content/site";
 
@@ -37,15 +38,12 @@ export default function Home() {
           <div>
             <h1>{me.headline}</h1>
             <p>{me.intro}</p>
-            <p className="ask">
-              <a className="button" href={mail}>
-                {me.cta}
-              </a>
+            <Talk accessKey={me.contactKey} email={me.email} label={me.cta}>
               <a href={me.resume} target="_blank" rel="noopener noreferrer">
                 Resume (PDF)
               </a>
               <span>{me.status}</span>
-            </p>
+            </Talk>
           </div>
         </section>
 
@@ -174,15 +172,12 @@ export default function Home() {
           <div className="side" />
           <div>
             <h3>If one of these numbers is one you need moved, write to me.</h3>
-            <p className="ask">
-              <a className="button" href={mail}>
-                {me.cta}
-              </a>
+            <Talk accessKey={me.contactKey} email={me.email} label={me.cta} always>
               <a href={mail}>{me.email}</a>
               <a href={me.resume} target="_blank" rel="noopener noreferrer">
                 Resume (PDF)
               </a>
-            </p>
+            </Talk>
           </div>
         </section>
       </main>

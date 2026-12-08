@@ -378,8 +378,139 @@ footer {
   white-space: nowrap;
 }
 
+.button {
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--blue);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
 .button:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--blue);
+}
+
+.button:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--blue);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* The note people write to me without leaving the page */
+
+.hero .ask {
+  margin-top: 1.2em;
+}
+
+.note {
+  margin: 1em 0 1.1em;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  font-family: var(--sans);
+  font-size: 0.92em;
+  box-shadow: 4px 4px 0 var(--mark);
+}
+
+.note.sent {
+  padding: 1em 1.1em;
+  font-weight: 600;
+}
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0.8em 0.9em 0;
+}
+
+.topics button {
+  padding: 0.3em 0.75em;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: none;
+  color: var(--soft);
+  font: inherit;
+  font-size: 0.88em;
+  cursor: pointer;
+}
+
+.topics button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--mark);
+  color: var(--ink);
+}
+
+.note textarea,
+.note input[type="email"] {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+}
+
+.note textarea {
+  padding: 0.8em 1em;
+  font-family: var(--serif);
+  font-size: 1.08em;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 6.5em;
+}
+
+.note textarea:focus-visible,
+.note input[type="email"]:focus-visible {
+  outline: none;
+}
+
+.note:focus-within {
+  box-shadow: 4px 4px 0 var(--blue);
+}
+
+.note ::placeholder {
+  color: #8a9099;
+}
+
+.note-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.6em 0.75em 0.75em 1em;
+  border-top: 1px solid var(--rule);
+}
+
+.note-foot input {
+  flex: 1 1 12em;
+  min-width: 0;
+  padding: 0.4em 0;
+}
+
+.note-foot .button {
+  box-shadow: none;
+  transform: none;
+}
+
+.note-foot .button:hover {
   background: var(--blue);
+}
+
+.note-error {
+  padding: 0 1em 0.9em;
+  color: #a12a1f;
+}
+
+.trap {
+  position: absolute;
+  left: -9999px;
 }
 
 /* Results band */
