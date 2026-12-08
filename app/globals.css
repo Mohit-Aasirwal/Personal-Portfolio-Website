@@ -649,3 +649,73 @@ footer {
     font-weight: 400;
   }
 }
+
+/* The main button: a band of dither sweeps across it, and fills it on hover */
+
+.ask .button {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-right: 1.05em;
+}
+
+.ask .button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4' shape-rendering='crispEdges'%3E%3Cpath fill='%235b7cff' d='M0 0h1v1H0zM2 2h1v1H2z'/%3E%3C/svg%3E") 0 0 / 4px 4px;
+  image-rendering: pixelated;
+  -webkit-mask: linear-gradient(105deg, transparent 38%, #000 50%, transparent 62%) 160% 0 / 320% 100% no-repeat;
+  mask: linear-gradient(105deg, transparent 38%, #000 50%, transparent 62%) 160% 0 / 320% 100% no-repeat;
+  animation: sheen 3.6s ease-in-out infinite;
+}
+
+.ask .button::after {
+  content: "→";
+  display: inline-block;
+  margin-left: 0.5em;
+  transition: transform 0.18s ease;
+}
+
+.ask .button:hover::before,
+.ask .button:focus-visible::before {
+  -webkit-mask: none;
+  mask: none;
+  animation: grain 0.5s steps(4) infinite;
+}
+
+.ask .button:hover::after,
+.ask .button:focus-visible::after {
+  transform: translateX(4px);
+}
+
+.ask .button[aria-expanded="true"]::before,
+.ask .button[aria-expanded="true"]::after {
+  display: none;
+}
+
+@keyframes sheen {
+  0%,
+  35% {
+    -webkit-mask-position: 160% 0;
+    mask-position: 160% 0;
+  }
+  80%,
+  100% {
+    -webkit-mask-position: -60% 0;
+    mask-position: -60% 0;
+  }
+}
+
+@keyframes grain {
+  to {
+    background-position: 4px 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ask .button::before {
+    animation: none;
+  }
+}
