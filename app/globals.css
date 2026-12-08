@@ -5,6 +5,7 @@
   --rule: #e3e5e8;
   --paper: #fdfdfc;
   --blue: #1a3fc4;
+  --mark: #c9d5ff;
   --sans: var(--font-sans), system-ui, sans-serif;
   --serif: var(--font-serif), Georgia, serif;
   --mono: var(--font-mono), ui-monospace, monospace;
@@ -215,12 +216,46 @@ h3 + p {
   border-bottom: 1px solid var(--rule);
 }
 
+/* Highlighter stroke behind a heading */
+.hl {
+  padding: 0 0.14em;
+  margin: 0 -0.14em;
+  background: linear-gradient(transparent 46%, var(--mark) 46%, var(--mark) 96%, transparent 96%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .result {
-  margin-top: 0.8em;
+  margin-top: 0.75em;
   padding-left: 14px;
   border-left: 2px solid var(--ink);
+  color: var(--ink);
   font-family: var(--sans);
-  font-size: 0.9em;
+  font-size: 0.95em;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.piece p + p {
+  margin-top: 0.75em;
+  color: var(--text);
+}
+
+.points {
+  margin-top: 0.6em;
+  padding-left: 1.15em;
+  font-family: var(--sans);
+  font-size: 0.88em;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.points li {
+  padding: 0.14em 0 0.14em 0.2em;
+}
+
+.points li::marker {
+  color: var(--blue);
 }
 
 .shot {

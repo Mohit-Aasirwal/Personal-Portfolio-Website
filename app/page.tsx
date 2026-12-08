@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Company } from "@/components/Company";
+import { DitherCanvas } from "@/components/DitherCanvas";
 import { experience, me, numbers, plan, side, value, work } from "@/content/site";
 
 export default function Home() {
@@ -25,6 +26,7 @@ export default function Home() {
             <span className="portrait">
               <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="160px" priority />
               <img className="dither" src={me.photo.dither} width={160} height={192} alt="" aria-hidden="true" decoding="async" />
+              <DitherCanvas src={me.photo.tone} />
             </span>
             <p className="mono">
               {me.role}
@@ -63,9 +65,18 @@ export default function Home() {
           <div className="pieces">
             {value.map((v) => (
               <article key={v.title} className="piece">
-                <h3>{v.title}</h3>
-                <p>{v.body}</p>
+                <h3>
+                  <span className="hl">{v.title}</span>
+                </h3>
                 <p className="result">{v.result}</p>
+                <p>{v.body}</p>
+                {v.points.length > 0 && (
+                  <ul className="points">
+                    {v.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                )}
               </article>
             ))}
           </div>
@@ -79,7 +90,9 @@ export default function Home() {
             {plan.map((step) => (
               <li key={step.title}>
                 <span className="mono">{step.when}</span>
-                <h3>{step.title}</h3>
+                <h3>
+                  <span className="hl">{step.title}</span>
+                </h3>
                 <p>{step.body}</p>
               </li>
             ))}
@@ -99,9 +112,18 @@ export default function Home() {
             <p className="lead">{work.summary}</p>
             {work.pieces.map((piece) => (
               <article key={piece.title} className="piece">
-                <h3>{piece.title}</h3>
-                <p>{piece.body}</p>
+                <h3>
+                  <span className="hl">{piece.title}</span>
+                </h3>
                 <p className="result">{piece.result}</p>
+                <p>{piece.body}</p>
+                {piece.points.length > 0 && (
+                  <ul className="points">
+                    {piece.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                )}
               </article>
             ))}
           </div>
