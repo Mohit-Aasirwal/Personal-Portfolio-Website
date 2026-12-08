@@ -4,7 +4,7 @@ export const me = {
   name: "Mohit Aasirwal",
   role: "Product engineer",
   location: "Indiranagar, Bangalore",
-  photo: { src: "/mohit-2.jpg", width: 600, height: 720, alt: "Mohit Aasirwal" },
+  photo: { src: "/mohit-2.jpg", dither: "/mohit-2-dither.png", width: 600, height: 720, alt: "Mohit Aasirwal" },
   resume: "https://drive.google.com/file/d/1qJU50IJRIt3lOpxhCjSifWPZ0nczmPr9/view", // public copy on Google Drive, with products unnamed
   email: "mohitaasirwal@gmail.com",
   github: "https://github.com/Mohit-Aasirwal",

@@ -22,7 +22,10 @@ export default function Home() {
       <main>
         <section className="row hero">
           <div className="side">
-            <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="160px" priority />
+            <span className="portrait">
+              <Image className="photo" src={me.photo.src} width={me.photo.width} height={me.photo.height} alt={me.photo.alt} sizes="160px" priority />
+              <img className="dither" src={me.photo.dither} width={160} height={192} alt="" aria-hidden="true" decoding="async" />
+            </span>
             <p className="mono">
               {me.role}
               <br />
