@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Company } from "@/components/Company";
+import { Contributions } from "@/components/Contributions";
 import { Talk } from "@/components/Talk";
 import { DitherCanvas } from "@/components/DitherCanvas";
 import { experience, me, numbers, plan, side, value, work } from "@/content/site";
@@ -148,6 +149,8 @@ export default function Home() {
             </p>
           </div>
         </section>
+
+        <Contributions user={me.github.split("/").pop() ?? ""} url={me.github} />
 
         <section id="experience">
           <div className="row">

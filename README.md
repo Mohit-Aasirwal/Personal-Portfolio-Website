@@ -1,4 +1,4 @@
-# mohitaasirwal.vercel.app
+# techie.is-a.dev
 
 My portfolio. One page, Next.js, plain CSS. All the words live in `content/site.ts`.
 

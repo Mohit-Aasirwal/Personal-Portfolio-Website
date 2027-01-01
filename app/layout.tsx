@@ -10,7 +10,7 @@ const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variabl
 const title = `${me.name} · ${me.role}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mohitaasirwal.vercel.app"),
+  metadataBase: new URL("https://techie.is-a.dev"),
   title,
   description: me.headline,
   openGraph: { title, description: me.headline, type: "website", url: "/" },
