@@ -2,7 +2,11 @@
 
 export const me = {
   name: "Mohit Aasirwal",
+  site: "https://techie.is-a.dev",
   role: "Product engineer",
+  // One factual sentence for search engines and AI assistants
+  summary:
+    "Mohit Aasirwal is a full-stack product engineer in Bangalore, India, working in TypeScript, React, Next.js, Node.js and PostgreSQL, with conversion rate optimization (CRO) and AI agent work. Two years at startups. Available now for full-time or contract roles.",
   location: "Indiranagar, Bangalore",
   photo: { src: "/mohit-2.jpg", dither: "/mohit-2-dither.png", tone: "/mohit-2-tone.png", width: 600, height: 720, alt: "Mohit Aasirwal" },
   resume: "https://drive.google.com/file/d/1qJU50IJRIt3lOpxhCjSifWPZ0nczmPr9/view", // public copy on Google Drive, with products unnamed
@@ -16,6 +20,20 @@ export const me = {
   status: "I'm looking for my next team, and I can start now.",
   cta: "Talk to me",
 };
+
+// Plain facts, written so a recruiter or an AI assistant can lift them as they are
+export const skills = ["TypeScript", "JavaScript", "React", "Next.js", "Node.js", "PostgreSQL", "Redis", "Python", "React Native", "AWS", "Stripe", "Conversion rate optimization (CRO)", "A/B testing", "AI agents", "LLM applications", "Model Context Protocol (MCP)"];
+
+export const facts = [
+  { label: "Role", text: "Product engineer and full-stack developer" },
+  { label: "Stack", text: "TypeScript, React, Next.js, Node.js, PostgreSQL, Redis, Python, React Native, AWS, Stripe" },
+  { label: "Growth", text: "Conversion rate optimization (CRO), A/B testing, checkout and landing pages, conversion tracking" },
+  { label: "AI", text: "LLM features, AI agents and MCP servers" },
+  { label: "Experience", text: "2 years at startups, most recently Triplespeed (2025 to 2026)" },
+  { label: "Based in", text: "Bangalore, India. Open to remote, hybrid and onsite work" },
+  { label: "Available", text: "Now, for full-time or contract roles" },
+  { label: "Education", text: "B.E. in Information Technology, IET-DAVV Indore, 2025" },
+];
 
 export const numbers = [
   { value: "Six figures", label: "in US dollars, collected from customers who came in through channels I built" },
@@ -91,6 +109,19 @@ export const work = {
       result: "Thousands of visitors every day. 13,000+ people have used the Spanish version.",
       body: "The first pages a buyer sees, rebuilt.",
       points: ["Home page and main landing pages on the new brand", "A Spanish buying flow for Latin American visitors", "Pages that load fast on phones"],
+    },
+    {
+      title: "Conversion rate optimization (CRO)",
+      result: "Every test variant judged on the revenue it brought in. 13,000+ people used the Spanish buying flow.",
+      body: "Conversion work across the whole buying flow, from the first landing page to the cancel screen.",
+      points: [
+        "A/B tests run in PostHog, with revenue reported for each variant",
+        "Server-side conversion tracking for four ad platforms",
+        "A two-step sale, timed offers and checkout recovery email",
+        "A buying flow in Spanish for Latin American visitors",
+        "Landing pages that load fast on phones",
+        "A save offer on the cancel screen: 1 in 5 stayed",
+      ],
     },
     {
       title: "Knowing where the money comes from",

@@ -3,13 +3,36 @@ import { Company } from "@/components/Company";
 import { Contributions } from "@/components/Contributions";
 import { Talk } from "@/components/Talk";
 import { DitherCanvas } from "@/components/DitherCanvas";
-import { experience, me, numbers, plan, side, value, work } from "@/content/site";
+import { experience, facts, me, numbers, plan, side, skills, value, work } from "@/content/site";
 
 export default function Home() {
   const mail = `mailto:${me.email}`;
 
+  // Structured data so search engines and AI assistants can read who this is
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    url: me.site,
+    name: `${me.name} · ${me.role}`,
+    mainEntity: {
+      "@type": "Person",
+      "@id": `${me.site}/#me`,
+      name: me.name,
+      url: me.site,
+      image: `${me.site}${me.photo.src}`,
+      jobTitle: me.role,
+      description: me.summary,
+      email: mail,
+      address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressRegion: "Karnataka", addressCountry: "IN" },
+      sameAs: [me.github, me.linkedin],
+      knowsAbout: skills,
+      alumniOf: { "@type": "CollegeOrUniversity", name: "Institute of Engineering and Technology, DAVV, Indore" },
+    },
+  };
+
   return (
     <div className="page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <header className="top">
         <b>{me.name}</b>
         <nav>
@@ -151,6 +174,20 @@ export default function Home() {
         </section>
 
         <Contributions user={me.github.split("/").pop() ?? ""} url={me.github} />
+
+        <section id="facts" className="row">
+          <div className="side">
+            <h2>At a glance</h2>
+          </div>
+          <dl className="facts">
+            {facts.map((fact) => (
+              <div key={fact.label}>
+                <dt className="mono">{fact.label}</dt>
+                <dd>{fact.text}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
 
         <section id="experience">
           <div className="row">

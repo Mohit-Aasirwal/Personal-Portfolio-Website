@@ -267,6 +267,32 @@ h3 + p {
   border-radius: 4px;
 }
 
+.facts {
+  font-family: var(--sans);
+  font-size: 0.9em;
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 1em;
+  padding: 0.5em 0;
+  border-top: 1px solid var(--rule);
+}
+
+.facts div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.facts dt {
+  padding-top: 0.25em;
+}
+
+.facts dd {
+  color: var(--text);
+}
+
 /* GitHub contribution graph: one column per week, Sunday on top */
 
 .cal {
